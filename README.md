@@ -9,3 +9,4 @@ This is my first Git and GitHub repository.
 - Creating commits
 - Connecting GitHub repositories
 - Pushing code to GitHub
+- Pull requests
